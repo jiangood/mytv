@@ -32,7 +32,7 @@ music.163.com,/weapi/*,HTTPS,none,网易云搜索/播放,中,第三方
 charts-spotify-com-service.spotify.com,/public/v0/charts,HTTPS,none,Spotify 榜单,低,第三方
 rss.marketingtools.apple.com,/api/v2/*,HTTPS,none,Apple Music 榜单,低,第三方
 mobile.ximalaya.com / search.ximalaya.com,/*,HTTPS,none,有声书搜索/信息,中,第三方
-raw.githubusercontent.com / gh-proxy.com / ghfast.top / cdn.jsdelivr.net,-,HTTPS,none,IPTV/TVBox/EPG 配置与镜像,中,第三方；配置可含 JS
+raw.githubusercontent.com / gh-proxy.com / ghfast.top / cdn.jsdelivr.net,-,HTTPS,none,IPTV/TVBox/EPG 配置与镜像,中,第三方；配置为不可信 JSON/列表
 iptv-org / Radio Browser 列表,-,HTTPS,none,频道/电台,低,第三方
 server.arcgisonline.com / gibs.earthdata.nasa.gov / services.swpc.noaa.gov,-,HTTPS,none,3D 地球/地图/极光,低,第三方
 WebDAV (user-provided),-,HTTP/HTTPS,Basic,个人书库,高,凭据本地明文；HTTP 时明文传输

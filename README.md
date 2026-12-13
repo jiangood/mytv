@@ -40,7 +40,7 @@
 | 版本 | `0.3.9` / `494729` |
 | minSdk / targetSdk / compileSdk | `23` / `37` / `37` |
 | MainActivity | `com.itv.app.MainActivity`（exported，LAUNCHER + LEANBACK_LAUNCHER，支持 PiP） |
-| 组件 | 1 个 Activity、0 个 Service、1 个非导出 FileProvider、1 个受 `DUMP` 权限保护的 AndroidX Receiver |
+| 组件 | 1 个 Activity、0 个 Service、1 个非导出 FileProvider、1 个 AndroidX 初始化 Provider、1 个受 `DUMP` 权限保护的 AndroidX Receiver |
 | ABI | `arm64-v8a`、`armeabi-v7a`（无 x86/x86_64） |
 | DEX | 2 个，6,937 个类 |
 | 签名 | v1 + v2（无 v3/v3.1）；证书 `CN=Android Debug, O=Android, C=US` |
@@ -90,7 +90,7 @@
 | **中** | Release 使用 Android Debug 证书，且只有 v1+v2 | 无法上架、后续换正式签名必须卸载重装；Debug keystore 泄露可签出同签名恶意更新 |
 | **中** | WebDAV 密码、B 站 Cookie、成人 PIN 明文存 SharedPreferences，且部分进入系统备份 | Root/取证/云备份可获取；B 站 Cookie 等同账号凭据 |
 | **中** | 网络安全配置全局允许明文 | 为上述 HTTP 链路敞开大门，无法阻止降级/明文源 |
-| **低-中** | TVBox/斗鱼远程 JS 无超时/指令数限制 | 安全对象隔离了 Java 访问，但恶意脚本可让电视卡死/内存耗尽 |
+| **低** | 斗鱼远程 JS 无超时/指令数限制 | 安全对象隔离了 Java 访问；异常脚本可让电视卡死/内存耗尽 |
 | **低** | 单 IP、无域名、无 TLS、无多活 | 服务不可达时账号/TMDB/游戏/更新/台标等多点失效；从复核网络即不可达 |
 | **低** | 无隐私政策、无第三方许可清单、无账号注销入口 | 商店/监管/开源许可证合规风险 |
 
@@ -115,7 +115,7 @@
 
 - Kotlin + Jetpack Compose for TV（`androidx.tv`、leanback、D-pad 焦点）
 - Media3/ExoPlayer + FFmpeg（`libavcodec 60.3.100`，AAC/AC3/DTS/MP3 等音频解码）+ HLS/DASH
-- OkHttp/Okio、Coil 3、kotlinx.coroutines、Rhino（TVBox/斗鱼签名 JS）
+- OkHttp/Okio、Coil 3、kotlinx.coroutines、Rhino（斗鱼签名 JS）
 - libretrodroid + 自下载 libretro 核心（FC/街机），OpenGL ES 2.0
 - 自研轻量 HTTP 服务（`ServerSocket:8899`）+ HTML 表单，用于手机投送
 - 数据层以 SharedPreferences + 应用私有文件 + 内置 TSV/JSON 资产为主，未发现 Room/SQLite
