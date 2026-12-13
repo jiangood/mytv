@@ -1,0 +1,3 @@
+# APK is intentionally not redistributed in this repository.
+# Verify a locally obtained copy against this hash before reproducing the review.
+3a07e6be0405e6278f03049ce54eb2080e99923849e9977e77c9819d75d72ad9  iTV-v0.3.9-release.apk

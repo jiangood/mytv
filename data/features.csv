@@ -1,0 +1,51 @@
+area,feature,evidence,status
+首页,今日热播/热门榜单,字符串+豆瓣接口,静态确认
+首页,豆瓣 Top250/口碑榜,assets/vod_catalog.tsv+frodo.douban.com,依赖第三方
+首页,电影/音乐奖项与影展,assets/awards.tsv+奖杯图,静态确认
+首页,拼音首字母搜索,assets/pinyin_initials.bin,静态确认
+发现,3D 地球/极光/慢直播,ArcGIS+NASA+NOAA+slow_live.tsv,依赖第三方
+直播,央视/卫视/地方/港澳台/海外,world_rank.tsv+world_extra.tsv,静态确认
+直播,m3u/txt/TVBox 订阅,订阅页面+JSON 校验,静态确认
+直播,测速/线路切换/重试,line_stats.tsv+错误文案,静态确认
+直播,EPG/正在播出,world_epg.tsv,静态确认
+直播,关注主播/直播间,关注文案,静态确认
+直播,弹幕/屏蔽词,B 站/虎牙/斗鱼/抖音接口,依赖第三方
+直播,慢直播,slow_live.tsv,依赖第三方
+直播,成人频道 PIN,adult_pin+adult_urls,静态确认
+直播,青少年模式,teen_mode,静态确认
+影视,25 个苹果 CMS 采集站,vod_sites.tsv,依赖第三方
+影视,跨站搜索/详情/选集/线路,vod 解析逻辑,静态确认
+影视,海报墙/分类,海报墙文案,静态确认
+影视,豆瓣/TMDB 元数据,代理接口,依赖第三方
+影视,片头片尾跳过,时间点文案,静态确认
+影视,多平台弹幕,弹幕接口,依赖第三方
+影视,片单/收藏/历史/续播,prefs+sync,静态确认
+影视,离线下载,未发现 Media3 offline/下载入口,未发现
+音乐,QQ 音乐/网易云搜索播放,c.y.qq.com+music.163.com,依赖第三方
+音乐,Spotify/Apple/Oricon 榜单,接口+classic_albums.tsv,依赖第三方
+音乐,MV,YouTube youtubei,依赖第三方
+音乐,歌词,lrclib 代理+QQ,依赖第三方
+音乐,音效/倍速/定时,播放设置文案,静态确认
+听,环球电台,Radio Browser+iptv-org+radio_themes.json,依赖第三方
+听,电台 3D 地球/主题歌单,cn_geo.tsv+timezones.json,静态确认
+听,有声书平台,喜马拉雅/懒人/蜻蜓/猫耳/酷我/荔枝,依赖第三方
+听,播客 RSS,RSS 表单/解析,静态确认
+听,WebDAV 书库,WebDAV 客户端,静态确认
+听,手机上传书籍,PUT /books/upload,静态确认
+听,书架/续听/定时,prefs,静态确认
+游戏,FC/街机模拟器,libretrodroid,静态确认
+游戏,核心/ROM 服务器下载,/v1/games*,依赖服务器
+游戏,手柄/映射/震动,蓝牙+GamepadsManager,静态确认
+游戏,存档/着色器/2P,存档/ShaderConfig,静态确认
+投送,局域网控制台,ServerSocket:8899,静态确认
+投送,推送直播间/搜索/编辑源,HTML 表单路由,静态确认
+投送,跨网 relay,ws:///v1/relay,依赖服务器
+账号,注册/登录/设备码,/v1/auth/*,静态确认
+账号,多端同步,/v1/sync,依赖服务器
+账号,ECDSA ticket,内置 P-256 公钥,静态确认
+账号,B 站扫码登录,passport.bilibili.com,依赖第三方
+系统,应用内更新+签名校验,/v1/update+ECDSA+SHA-256,静态确认
+系统,PiP,Manifest supportsPictureInPicture,静态确认
+系统,后台音频/通知,无 Service/无 POST_NOTIFICATIONS,未发现
+系统,中文 UI,硬编码 CJK 字符串,静态确认
+系统,85 locale 资源,资源表,静态确认（库为主）

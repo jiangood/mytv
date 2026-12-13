@@ -1,0 +1,3 @@
+# Optional dependency for full manifest/DEX parsing.
+# The scan script still works without it (hashes, ZIP layout, signing block IDs).
+androguard>=4.1,<5

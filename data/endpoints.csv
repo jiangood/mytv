@@ -1,0 +1,38 @@
+host,path,transport,auth,purpose,sensitivity,notes
+39.108.175.141:5080,/v1/auth/*,HTTP,none/credentials,注册/登录/设备码/刷新/登出,高,密码与 token 明文传输
+39.108.175.141:5080,/v1/me,HTTP,Bearer,账号信息,高,明文
+39.108.175.141:5080,/v1/sync,HTTP,Bearer,收藏/历史/片单/搜索/书架同步,高,明文；服务端可见用户偏好
+39.108.175.141:5080,/v1/update,HTTP,none,版本检查与签名更新元数据,中,ECDSA 签名；HTTP 可阻断/重放
+39.108.175.141:5080,/v1/config,HTTP,none,客户端配置,中,明文
+39.108.175.141:5080,/v1/res/*,HTTP,none,影视站/成人站/电台/书籍/慢直播资源,中,明文；部分内容敏感
+39.108.175.141:5080,/v1/douban/,HTTP,none,豆瓣代理,中,服务端可见查询
+39.108.175.141:5080,/v1/tmdb/,HTTP,none,TMDB 代理,低,含服务端 TMDB key
+39.108.175.141:5080,/v1/img,HTTP,none,图片代理,低,SSRF 面在服务端
+39.108.175.141:5080,/v1/vodpick/,HTTP,none,影视选源,中,服务端可见观看意图
+39.108.175.141:5080,/v1/similar/,HTTP,none,相似推荐,低,
+39.108.175.141:5080,/v1/music/,HTTP,none,音乐代理,低,
+39.108.175.141:5080,/v1/lrclib/get,HTTP,none,歌词查询,低,服务端可见歌名
+39.108.175.141:5080,/v1/games*,HTTP,Bearer,游戏/核心列表与下载,高,核心 .so 未签名清单；dlopen
+39.108.175.141:5080,/v1/relay,WS,Bearer,手机→电视跨网推送,高,ws:// 明文；token 可截获
+39.108.175.141:5080,/v1/reports,HTTP,Bearer,举报/反馈,低,
+<LAN-IP>:8899,/,HTTP,none,手机投送控制台,高,无鉴权/无 CSRF；同网可访问
+douban.com (frodo/movie/img9),/rexxar/api/v2/*,HTTPS,none,豆瓣元数据/榜单/图片,中,第三方；可能违反条款
+image.tmdb.org,/t/p/*,HTTPS,none,TMDB 海报,低,经自有代理
+api.bilibili.com,/*,HTTPS,cookie,视频/直播/弹幕/登录,高,第三方；Cookie 本地明文
+api.live.bilibili.com,/*,HTTPS,none,直播列表/房间/弹幕,中,第三方
+passport.bilibili.com,/*,HTTPS,none,扫码登录,高,第三方
+www.douyu.com / playweb.douyucdn.cn,/*,HTTPS,none,直播列表/播放/签名 JS,中,第三方
+www.huya.com / mp.huya.com / live.cdn.huya.com,/*,HTTPS,none,直播列表/播放,中,第三方
+live.douyin.com / www.douyin.com,/*,HTTPS,none,直播/短视频 feed/播放,中,第三方
+vv.video.qq.com / dm.video.qq.com,/*,HTTPS,none,腾讯视频/弹幕,中,第三方
+pcw-api.iq.com / pcw-api.iqiyi.com / cmts.iqiyi.com,/*,HTTPS,none,爱奇艺信息/弹幕,中,第三方
+pcweb.api.mgtv.com / galaxy.bz.mgtv.com,/*,HTTPS,none,芒果信息/弹幕,中,第三方
+y.qq.com / c.y.qq.com / u.y.qq.com,/*,HTTPS,none,QQ 音乐搜索/播放/歌词,中,第三方
+music.163.com,/weapi/*,HTTPS,none,网易云搜索/播放,中,第三方
+charts-spotify-com-service.spotify.com,/public/v0/charts,HTTPS,none,Spotify 榜单,低,第三方
+rss.marketingtools.apple.com,/api/v2/*,HTTPS,none,Apple Music 榜单,低,第三方
+mobile.ximalaya.com / search.ximalaya.com,/*,HTTPS,none,有声书搜索/信息,中,第三方
+raw.githubusercontent.com / gh-proxy.com / ghfast.top / cdn.jsdelivr.net,-,HTTPS,none,IPTV/TVBox/EPG 配置与镜像,中,第三方；配置可含 JS
+iptv-org / Radio Browser 列表,-,HTTPS,none,频道/电台,低,第三方
+server.arcgisonline.com / gibs.earthdata.nasa.gov / services.swpc.noaa.gov,-,HTTPS,none,3D 地球/地图/极光,低,第三方
+WebDAV (user-provided),-,HTTP/HTTPS,Basic,个人书库,高,凭据本地明文；HTTP 时明文传输

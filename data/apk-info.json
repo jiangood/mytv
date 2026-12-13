@@ -1,0 +1,49 @@
+{
+  "file": "iTV-v0.3.9-release.apk",
+  "size_bytes": 14085621,
+  "sha256": "3a07e6be0405e6278f03049ce54eb2080e99923849e9977e77c9819d75d72ad9",
+  "md5": "7b8ef073b709e64be80d7f5dba3b0295",
+  "package": "com.itv.app",
+  "app_name": "iTV",
+  "version_name": "0.3.9",
+  "version_code": 494729,
+  "min_sdk": 23,
+  "target_sdk": 37,
+  "compile_sdk": 37,
+  "main_activity": "com.itv.app.MainActivity",
+  "abis": ["arm64-v8a", "armeabi-v7a"],
+  "dex": {
+    "files": 2,
+    "classes": 6937,
+    "classes_dex_bytes": 3216036,
+    "classes2_dex_bytes": 4926352
+  },
+  "signing": {
+    "schemes": ["v1", "v2"],
+    "v3_present": false,
+    "v31_present": false,
+    "cert_subject": "CN=Android Debug, O=Android, C=US",
+    "cert_issuer": "CN=Android Debug, O=Android, C=US",
+    "cert_sha256": "d48fcfe52519dd7dfac272b954aa2ab10b8cd1d5ebebbd6aff02d73d297d3a9c",
+    "cert_sha1": "2e50bba55b40e1a8eb2c368a2098f5ed030984b5",
+    "serial": "0x1",
+    "not_before": "2026-10-15T03:05:12Z",
+    "not_after": "2056-10-07T03:05:12Z"
+  },
+  "build": {
+    "agp": "9.4.1",
+    "vcs": "NO_VALID_GIT_FOUND"
+  },
+  "backup": {
+    "allow_backup": true,
+    "excluded_prefs": ["account.xml", "cloud_sync.xml"]
+  },
+  "network": {
+    "api_base": "http://39.108.175.141:5080",
+    "cleartext_permitted_globally": true,
+    "relay": "ws://39.108.175.141:5080/v1/relay",
+    "lan_control_port": 8899
+  },
+  "locales_declared": 85,
+  "ui_language": "zh-CN (hardcoded)"
+}

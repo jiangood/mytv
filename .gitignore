@@ -1,0 +1,10 @@
+*.apk
+*.apks
+*.xapk
+__pycache__/
+*.pyc
+.venv/
+venv/
+jadx-out/
+smali/
+out/

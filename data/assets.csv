@@ -1,0 +1,20 @@
+file,entries,purpose,notes
+vod_catalog.tsv,12148,豆瓣影视目录（ID/类型/年份/标题）,离线搜索/海报墙
+awards.tsv,14421,电影/音乐奖项与提名,含届次/类别/得奖
+world_rank.tsv,10234,各国频道/排行数据,环球频道
+world_extra.tsv,1787,补充环球频道,含 FAST/地区台
+world_epg.tsv,1151,EPG 频道映射,XMLTV 频道 id → 台
+world_youtube.tsv,452,YouTube 直播频道映射,频道/视频 id
+books.tsv,226,有声书（喜马拉雅封面/ID）,听书目录
+classic_albums.tsv,1198,经典专辑榜,音乐
+music_awards.tsv,918,音乐奖项,音乐
+music_tv.tsv,124,音乐电视/榜单相关,音乐
+cn_geo.tsv,2982,国内地理坐标,电台/地图
+cn_regions.tsv,3190,国内频道归属,直播分类
+slow_live.tsv,68,慢直播/摄像头,含取流方式/Referer
+featured.tsv,57,精选 FAST 频道,直播
+radio_themes.json,3 主题/24 台,环球电台主题歌单,人工挑选
+trophies/film/*.png,23,奖杯插图,奖项页
+pinyin_initials.bin,-,拼音首字母搜索,44 KB
+timezones.json,-,时区,100 KB
+PublicSuffixDatabase.list,-,OkHttp 公共后缀,132 KB

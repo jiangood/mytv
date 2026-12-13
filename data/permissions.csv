@@ -1,0 +1,14 @@
+permission,max_sdk,declared,likely_purpose,assessment
+android.permission.INTERNET,,true,全部网络访问,必需
+android.permission.ACCESS_NETWORK_STATE,,true,网络状态/断网提示,必需
+android.permission.READ_MEDIA_IMAGES,,true,读取本地图片（自定义背景/封面等）,必要性需在隐私政策说明
+android.permission.READ_EXTERNAL_STORAGE,32,true,旧系统读取媒体/书籍,兼容旧设备
+android.permission.WRITE_EXTERNAL_STORAGE,28,true,旧系统保存下载/书籍,兼容旧设备
+android.permission.REQUEST_INSTALL_PACKAGES,,true,应用内更新安装 APK,高敏感；商店政策重点
+android.permission.WAKE_LOCK,,true,播放/下载保持唤醒,合理
+android.permission.BLUETOOTH,30,true,旧系统蓝牙手柄配对,兼容
+android.permission.BLUETOOTH_ADMIN,30,true,旧系统蓝牙管理,兼容
+android.permission.BLUETOOTH_SCAN,,true,Android 12+ 扫描手柄,已声明 neverForLocation
+android.permission.BLUETOOTH_CONNECT,,true,连接手柄,合理
+android.permission.ACCESS_FINE_LOCATION,30,true,Android 6-11 BLE 扫描系统要求,未发现 LocationManager 使用
+com.itv.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,,true,AndroidX 动态广播,标准

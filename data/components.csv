@@ -1,0 +1,7 @@
+component,type,exported,protection,declared_in_manifest,assessment
+com.itv.app.MainActivity,Activity,true,无,是,Launcher 必需；无 deep link；仅 MAIN/LAUNCHER
+androidx.core.content.FileProvider,Provider,false,grantUriPermissions,是,仅暴露 cache/update 与 external-cache/update
+androidx.profileinstaller.ProfileInstallReceiver,Receiver,true,android.permission.DUMP,是,AndroidX 标准组件；系统权限保护
+androidx.startup.InitializationProvider,Provider,false,-,是,AndroidX 初始化
+(no Service),Service,-,-,否,没有后台 Service
+(no boot receiver),Receiver,-,-,否,没有开机自启
